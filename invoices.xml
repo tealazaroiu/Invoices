@@ -1,0 +1,29 @@
+<invoices>
+  <invoice>
+    <customerCode>1</customerCode>
+    <invoiceType>Type1</invoiceType>
+    <amount>100</amount>
+    <invoiceDate>2025-01-02</invoiceDate>
+  </invoice>
+
+  <invoice>
+    <customerCode>2</customerCode>
+    <invoiceType>Type2</invoiceType>
+    <amount>200</amount>
+    <invoiceDate>2025-02-03</invoiceDate>
+  </invoice>
+
+  <invoice>
+    <customerCode>3</customerCode>
+    <invoiceType>Type3</invoiceType>
+    <amount>300</amount>
+    <invoiceDate>2025-03-04</invoiceDate>
+  </invoice>
+
+  <invoice>
+    <customerCode>4</customerCode>
+    <invoiceType>Type4</invoiceType>
+    <amount>400</amount>
+    <invoiceDate>2025-04-01</invoiceDate>
+  </invoice>
+</invoices>
